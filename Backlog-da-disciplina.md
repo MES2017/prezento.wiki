@@ -21,7 +21,7 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 
 * Link da issue: [https://github.com/mezuro/prezento/issues/390](https://github.com/mezuro/prezento/issues/390)
 * Esta issue contém um Pull Request aberto, neste [link](https://github.com/mezuro/prezento/pull/394)
-* Status: Não alocada
+* Status: Alocada para a Sprint 0
 
 ## Pagination for repositories list
 
