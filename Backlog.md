@@ -25,11 +25,11 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 
 ## Pagination for repositories list
 
-* [https://github.com/mezuro/prezento/issues/361](https://github.com/mezuro/prezento/issues/361)
+* Link da issue: [https://github.com/mezuro/prezento/issues/361](https://github.com/mezuro/prezento/issues/361)
 * Esta issue contém um Pull Request aberto, neste [link](https://github.com/mezuro/prezento/pull/375). Porém, como já discutido nesta [lista](https://groups.google.com/forum/#!topic/mezuro/LZAsVc51FbI), a paginação foi feita de forma não otimizada.
 * Status: Não alocada
 
 ## Replace webrick by puma
 
-* [https://github.com/mezuro/prezento/issues/383](https://github.com/mezuro/prezento/issues/383)
+* Link da issue: [https://github.com/mezuro/prezento/issues/383](https://github.com/mezuro/prezento/issues/383)
 * Status: Não alocada
