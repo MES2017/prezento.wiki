@@ -23,3 +23,4 @@ Essa primeira sprint tem como objetivo familiarizar os membros do projeto com o 
 | [Handle invalid dates for processing with date](https://github.com/mezuro/prezento/issues/283) | Kassia Catarine / Lucas Amoedo |
 | [Refactor MetricConfiguration Code Validation](https://github.com/mezuro/kalibro_configurations/issues/53) | Pedro Ivo / Vitor Barbosa |
 | [Fix page to show the header](https://github.com/mezuro/mezuro.github.io/issues/3) | Marcelo Cristiano / Marcelo Martins |
+| [Remove 'back' buttons](https://github.com/mezuro/prezento/issues/390) | Marcelo Cristiano / Marcelo Martins |
