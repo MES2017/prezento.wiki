@@ -9,3 +9,7 @@ Esta organização contém o fork do projeto Mezuro, que será utilizado na disc
 | Marcelo Martins| [oliveiraMarcelo](https://github.com/oliveiraMarcelo) |
 | Pedro Ivo| [freemanpivo](https://github.com/freemanpivo) |
 | Vítor Barbosa | [vitorbaraujo](https://github.com/vitorbaraujo) |
+
+## Backlog
+
+O Backlog da disciplina pode ser encontrado neste [link](https://github.com/MES2017/prezento/wiki/Backlog-da-disciplina)
