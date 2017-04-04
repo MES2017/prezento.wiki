@@ -1,6 +1,6 @@
 # Objetivos
 
-A Sprint 1 tem como objetivo tentar entregar umas das histórias da Sprint 0 que tornou-se dívida técnica ([Remove 'back' buttons](https://github.com/mezuro/prezento/issues/390)), além de solucionar novas issues do repositório do Mezuro marcadas com a tag 'newcomers'.
+<p align="justify">A Sprint 1 tem como objetivo tentar entregar umas das histórias da Sprint 0 que tornou-se dívida técnica <a href="https://github.com/mezuro/prezento/issues/390">Remove 'back' buttons</a>, além de solucionar novas issues do repositório do Mezuro marcadas com a tag 'newcomers'.</p>
 
 
 ------------------
@@ -17,7 +17,7 @@ A Sprint 1 tem como objetivo tentar entregar umas das histórias da Sprint 0 que
 
 # Issues alocadas
 
-* Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 0, definiu-se 3 issues para o blacklog da Sprint, sendo uma issue alocada por par:
+Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 0, definiu-se 3 issues para o blacklog da Sprint, sendo uma issue alocada por par:
 
 | Issue | Dupla |
 | :---: | :---: |
