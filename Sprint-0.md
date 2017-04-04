@@ -27,10 +27,14 @@ Essa primeira sprint tem como objetivo familiarizar os membros do projeto com o 
 
 ## Issues Concluídas
 
-* [Handle invalid dates for processing with date](https://github.com/mezuro/prezento/issues/283); (Amoêdo e Kassia).
-* [Fix page to show the header](https://github.com/mezuro/mezuro.github.io/issues/3); (Marcelo Cristiano e Marcelo Martins).
+| Issue | Dupla | Status |
+| :---: | :---: | :---: |
+|[Handle invalid dates for processing with date](https://github.com/mezuro/prezento/issues/283)| (Amoêdo e Kassia)| Concluída. Aguardando Pull Request.| 
+|[Fix page to show the header](https://github.com/mezuro/mezuro.github.io/issues/3)| (Marcelo Cristiano e Marcelo Martins)| Concluída. Aguardando Pull Request. |
 
 ## Issues em Débito
 
-* [Refactor MetricConfiguration Code Validation](https://github.com/mezuro/kalibro_configurations/issues/53); (Pedro Ivo e Vitor)
-* [Remove 'back' buttons](https://github.com/mezuro/prezento/issues/390)
+| Issue | Dupla | Status |
+| :---: | :---: | :---: |
+| [Refactor MetricConfiguration Code Validation](https://github.com/mezuro/kalibro_configurations/issues/53) | (Pedro Ivo e Vitor)| Aguardando Implementação | 
+|[Remove 'back' buttons](https://github.com/mezuro/prezento/issues/390)| - | Aguardando implementação |
