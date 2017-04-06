@@ -5,23 +5,23 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 ##  Handle invalid dates for processing with date
 
 * Link da issue: [https://github.com/mezuro/prezento/issues/283](https://github.com/mezuro/prezento/issues/283)
-* Status: Alocada para a Sprint 0
+* Status: Concluída. Pull Request em aberto
 
 ## Refactor MetricConfiguration Code Validation
 
 * Link da issue: [https://github.com/mezuro/kalibro_configurations/issues/53](https://github.com/mezuro/kalibro_configurations/issues/53)
-* Status: Alocada para a Sprint 0
+* Status: Não alocada
 
 ## Fix page to show the header
 
 * Link da issue: [https://github.com/mezuro/mezuro.github.io/issues/3](https://github.com/mezuro/mezuro.github.io/issues/3)
-* Status: Alocada para a Sprint 0
+* Status: Concluída. Pull Request em aberto
 
 ## Remove 'back' buttons
 
 * Link da issue: [https://github.com/mezuro/prezento/issues/390](https://github.com/mezuro/prezento/issues/390)
 * Esta issue contém um Pull Request aberto, neste [link](https://github.com/mezuro/prezento/pull/394)
-* Status: Alocada para a Sprint 0
+* Status: Alocada para a Sprint 1
 
 ## Pagination for repositories list
 
@@ -32,4 +32,9 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 ## Replace webrick by puma
 
 * Link da issue: [https://github.com/mezuro/prezento/issues/383](https://github.com/mezuro/prezento/issues/383)
-* Status: Não alocada
+* Status: Alocada para a sprint 1
+
+## Handle unsupported format requests
+
+* Link da issue: [https://github.com/mezuro/prezento/issues/301](https://github.com/mezuro/prezento/issues/301)
+* Status: Alocada para a sprint 1
