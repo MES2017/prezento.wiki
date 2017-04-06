@@ -31,7 +31,7 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 0, d
 
 | Issue | Dupla | Status |
 | :---: | :---: | :---: |
-| - | -| -| 
+| [Handle unsupported format requests](https://github.com/mezuro/prezento/issues/301) | Kassia Catarine / Vítor Barbosa | Concluída. Pull Request aberto. | 
 
 ## Issues em Débito
 
