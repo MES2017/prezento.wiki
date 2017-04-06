@@ -21,7 +21,7 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 0, d
 
 | Issue | Dupla |
 | :---: | :---: |
-| [Handle text format requests](https://github.com/mezuro/prezento/issues/296) | Kassia Catarine / Vitor Barbosa |
+| [Handle unsupported format requests](https://github.com/mezuro/prezento/issues/301) | Kassia Catarine / Vitor Barbosa |
 | [Replace webrick by puma](https://github.com/mezuro/prezento/issues/383) | Marcelo Martins / Lucas Amoedo |
 | [Remove 'back' buttons](https://github.com/mezuro/prezento/issues/390) | Marcelo Cristiano / Pedro Ivo |
 
