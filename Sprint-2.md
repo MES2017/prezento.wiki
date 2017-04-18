@@ -24,6 +24,7 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 1, d
 | [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | - |
 | [Use Flags for Language Selection](https://github.com/mezuro/prezento/issues/397) | - |
 | [Display User Avatar instead of Name](https://github.com/mezuro/prezento/issues/398) | - | 
+| [Tutorial page has overriding cards](https://github.com/mezuro/mezuro.github.io/issues/6) | - |
 
 # Resultados
 
