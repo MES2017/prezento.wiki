@@ -31,8 +31,9 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 0, d
 
 | Issue | Dupla | Status |
 | :---: | :---: | :---: |
-| [Handle unsupported format requests](https://github.com/mezuro/prezento/issues/301) | Kassia Catarine / Vítor Barbosa | Concluída. Pull Request aberto. [link](https://github.com/mezuro/prezento/pull/400)| 
+| [Handle unsupported format requests](https://github.com/mezuro/prezento/issues/301) | Kassia Catarine / Vítor Barbosa | Concluída. Pull Request ACEITO. [link](https://github.com/mezuro/prezento/pull/400)| 
 | [Remove 'back' buttons](https://github.com/mezuro/prezento/issues/390) | Marcelo Cristiano / Pedro Ivo | Concluída. Pull Request aberto. [link](https://github.com/mezuro/prezento/pull/404)|
+| [Replace webrick by puma](https://github.com/mezuro/prezento/issues/383) | Marcelo Martins / Lucas Amoedo | Concluída. Pull Request aberto. [link](https://github.com/mezuro/prezento/pull/405)|
 
 ## Issues em Débito
 
