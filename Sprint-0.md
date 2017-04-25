@@ -12,7 +12,7 @@ Essa primeira sprint tem como objetivo familiarizar os membros do projeto com o 
 * Marcelo Cristiano / Marcelo Martins
 * Pedro Ivo / Vítor Barbosa
 
-# Issues alocadas
+# Sprint Backlog
 
 * Pelo fato de ser uma sprint de familiarização com o ambiente do Mezuro, foi alocada apenas uma issue para cada dupla, como visto abaixo:
 
