@@ -15,7 +15,7 @@
 * Lucas Amoedo / Marcelo Martins
 * Marcelo Cristiano / Pedro Ivo
 
-# Issues alocadas
+# Sprint Backlog
 
 Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 0, definiu-se 3 issues para o blacklog da Sprint, sendo uma issue alocada por par:
 
