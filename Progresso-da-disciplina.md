@@ -13,7 +13,7 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 
 ## Issues alocadas
 
-## Issues em aberto
+## Issues no backlog
 
 * Refactor MetricConfiguration Code Validation ([link](https://github.com/mezuro/kalibro_configurations/issues/53))
 * Pagination for repositories list ([link](https://github.com/mezuro/prezento/issues/361))
