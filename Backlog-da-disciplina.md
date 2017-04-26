@@ -1,5 +1,3 @@
-# Backlog
-
 As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manutenção e Evolução de Software.
 
 ## Issues concluídas (PR aceito)
