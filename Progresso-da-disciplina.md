@@ -23,3 +23,5 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 * Refactor MetricConfiguration Code Validation ([link](https://github.com/mezuro/kalibro_configurations/issues/53))
 * Pagination for repositories list ([link](https://github.com/mezuro/prezento/issues/361))
 * Handle text format requests ([link](https://github.com/mezuro/prezento/issues/296))
+* ProjectAttributes image ([link](https://github.com/mezuro/prezento/issues/264))
+* Replace Konacha by Teaspoon ([link](https://github.com/mezuro/prezento/pull/395))
