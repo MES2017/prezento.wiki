@@ -13,7 +13,13 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 
 ## Issues alocadas
 
+* Remove home link ([link](https://github.com/mezuro/prezento/issues/366))
+* Use flags for language selection ([link](https://github.com/mezuro/prezento/issues/397))
+* Display user avatar instead of name ([link](https://github.com/mezuro/prezento/issues/398))
+* Tutorial page has overriding cards ([link](https://github.com/mezuro/mezuro.github.io/issues/6))
+
 ## Issues no backlog
 
 * Refactor MetricConfiguration Code Validation ([link](https://github.com/mezuro/kalibro_configurations/issues/53))
 * Pagination for repositories list ([link](https://github.com/mezuro/prezento/issues/361))
+* Handle text format requests ([link](https://github.com/mezuro/prezento/issues/296))
