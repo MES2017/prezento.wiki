@@ -21,7 +21,6 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 1, d
 
 | Issue | Dupla |
 | :---: | :---: |
-| [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | Kassia Catarine / Marcelo Cristiano |
 | [Use Flags for Language Selection](https://github.com/mezuro/prezento/issues/397) | Marcelo Martins / Vítor Barbosa |
 | [Display User Avatar instead of Name](https://github.com/mezuro/prezento/issues/398) | Pedro Ivo / Lucas Amoedo | 
 | [Tutorial page has overriding cards](https://github.com/mezuro/mezuro.github.io/issues/6) | Kassia Catarine / Marcelo Cristiano |
@@ -32,6 +31,7 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 1, d
 
 | Issue | Dupla | Status |
 | :---: | :---: | :---: |
+| [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | Vítor Barbosa / Marcelo Martins | PR aceito |
 | - | - | 
 
 
