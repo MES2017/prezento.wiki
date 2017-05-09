@@ -4,6 +4,7 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 
 * Fix page to show the header ([link](https://github.com/mezuro/mezuro.github.io/issues/3))
 * Handle unsupported format requests ([link](https://github.com/mezuro/prezento/issues/301))
+* Remove home link ([link](https://github.com/mezuro/prezento/issues/366))
 
 ## Issues em revisão
 
@@ -13,7 +14,6 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 
 ## Issues alocadas
 
-* Remove home link ([link](https://github.com/mezuro/prezento/issues/366))
 * Use flags for language selection ([link](https://github.com/mezuro/prezento/issues/397))
 * Display user avatar instead of name ([link](https://github.com/mezuro/prezento/issues/398))
 * Tutorial page has overriding cards ([link](https://github.com/mezuro/mezuro.github.io/issues/6))
