@@ -16,23 +16,23 @@ Como as issues serão individuais, não haverá pareamento nesta sprint.
 
 | Issue | Membro |
 | :---: | :---: |
-| | |
-| | |
-| | |
-| | |
+| [Replace Konacha by Teaspoon](https://github.com/mezuro/prezento/pull/395) | Lucas Amoedo |
+| [Missing processing results translations](https://github.com/mezuro/prezento/issues/312) | Kassia Catarine |
+| [Share button does not appear on top of cards with white images](https://github.com/mezuro/mezuro.github.io/issues/8) | Marcelo Cristiano |
+| [ProjectAttributes image](https://github.com/mezuro/prezento/issues/264) | Marcelo Martins |
+| [Blue screen randomly appears when any key is typed into header search form](https://github.com/mezuro/mezuro.github.io/issues/9) | Pedro Ivo |
+| [Handle text format requests](https://github.com/mezuro/prezento/issues/296) | Vítor Barbosa |
+
 # Resultados
 
 ## Issues Concluídas
 
-| Issue | Dupla | Status |
-| :---: | :---: | :---: |
-| [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | Vítor Barbosa / Marcelo Martins | PR aceito ([pull request](https://github.com/mezuro/prezento/pull/408)) |
-| [Use Flags for Language Selection](https://github.com/mezuro/prezento/issues/397) | Marcelo Martins / Vítor Barbosa | PR aberto ([pull request](https://github.com/mezuro/prezento/pull/409)) |
-| [Display User Avatar instead of Name](https://github.com/mezuro/prezento/issues/398) | Pedro Ivo / Lucas Amoedo | PR aberto ([pull request](https://github.com/mezuro/prezento/pull/411)) |
-| [Tutorial page has overriding cards](https://github.com/mezuro/mezuro.github.io/issues/6) | Kassia Catarine / Marcelo Cristiano | PR aberto ([pull request](https://github.com/mezuro/mezuro.github.io/pull/7)) |
+| Issue | Status |
+| :---: | :---: |
+| - | - | 
 
 ## Issues em Débito
 
-| Issue | Dupla | Status |
-| :---: | :---: | :---: |
-| - | -| -| 
+| Issue | Status |
+| :---: | :---: |
+| - | - | 
