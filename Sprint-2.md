@@ -32,10 +32,10 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 1, d
 
 | Issue | Dupla | Status |
 | :---: | :---: | :---: |
-| [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | Vítor Barbosa / Marcelo Martins | PR aceito |
-| [Use Flags for Language Selection](https://github.com/mezuro/prezento/issues/397) | Marcelo Martins / Vítor Barbosa | PR aberto |
-| [Display User Avatar instead of Name](https://github.com/mezuro/prezento/issues/398) | Pedro Ivo / Lucas Amoedo | PR aberto |
-| [Tutorial page has overriding cards](https://github.com/mezuro/mezuro.github.io/issues/6) | Kassia Catarine / Marcelo Cristiano | PR aberto |
+| [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | Vítor Barbosa / Marcelo Martins | PR aceito ([pull request](https://github.com/mezuro/prezento/pull/408)) |
+| [Use Flags for Language Selection](https://github.com/mezuro/prezento/issues/397) | Marcelo Martins / Vítor Barbosa | PR aberto ([pull request](https://github.com/mezuro/prezento/pull/409)) |
+| [Display User Avatar instead of Name](https://github.com/mezuro/prezento/issues/398) | Pedro Ivo / Lucas Amoedo | PR aberto ([pull request](https://github.com/mezuro/prezento/pull/411)) |
+| [Tutorial page has overriding cards](https://github.com/mezuro/mezuro.github.io/issues/6) | Kassia Catarine / Marcelo Cristiano | PR aberto ([pull request](https://github.com/mezuro/mezuro.github.io/pull/7)) |
 
 ## Issues em Débito
 
