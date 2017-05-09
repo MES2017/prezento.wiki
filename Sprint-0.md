@@ -2,17 +2,17 @@ Essa primeira sprint tem como objetivo familiarizar os membros do projeto com o 
 
 ------------------
 
-# Duração da Sprint
+### Duração da Sprint
 
 * De 23/03 a 30/03
 
-# Pareamento
+### Pareamento
 
 * Kassia Catarine / Lucas Amoedo
 * Marcelo Cristiano / Marcelo Martins
 * Pedro Ivo / Vítor Barbosa
 
-# Sprint Backlog
+### Sprint Backlog
 
 * Pelo fato de ser uma sprint de familiarização com o ambiente do Mezuro, foi alocada apenas uma issue para cada dupla, como visto abaixo:
 
@@ -23,16 +23,16 @@ Essa primeira sprint tem como objetivo familiarizar os membros do projeto com o 
 | [Fix page to show the header](https://github.com/mezuro/mezuro.github.io/issues/3) | Marcelo Cristiano / Marcelo Martins |
 | [Remove 'back' buttons](https://github.com/mezuro/prezento/issues/390) | Marcelo Cristiano / Marcelo Martins |
 
-# Resultados
+### Resultados
 
-## Issues Concluídas
+#### Issues Concluídas
 
 | Issue | Dupla | Status |
 | :---: | :---: | :---: |
 |[Handle invalid dates for processing with date](https://github.com/mezuro/prezento/issues/283)| (Amoêdo e Kassia)| Concluída. Aguardando Pull Request.| 
 |[Fix page to show the header](https://github.com/mezuro/mezuro.github.io/issues/3)| (Marcelo Cristiano e Marcelo Martins)| Concluída. Aguardando Pull Request. |
 
-## Issues em Débito
+#### Issues em Débito
 
 | Issue | Dupla | Status |
 | :---: | :---: | :---: |
