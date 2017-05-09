@@ -1,18 +1,18 @@
-# Objetivos
+### Objetivos
 
 <p align="justify">A partir desta sprint a cada integrante da equipe será alocada uma issue. Portanto, haverão mais issues alocadas nesta sprint do que o usual.</p>
 
 ------------------
 
-# Duração da Sprint
+### Duração da Sprint
 
 * De 09/05/2017 a 18/05/2017
 
-# Pareamento
+### Pareamento
 
 Como as issues serão individuais, não haverá pareamento nesta sprint.
 
-# Sprint Backlog
+### Sprint Backlog
 
 | Issue | Membro |
 | :---: | :---: |
@@ -23,15 +23,15 @@ Como as issues serão individuais, não haverá pareamento nesta sprint.
 | [Blue screen randomly appears when any key is typed into header search form](https://github.com/mezuro/mezuro.github.io/issues/9) | Pedro Ivo |
 | [Handle text format requests](https://github.com/mezuro/prezento/issues/296) | Vítor Barbosa |
 
-# Resultados
+### Resultados
 
-## Issues Concluídas
+#### Issues Concluídas
 
 | Issue | Status |
 | :---: | :---: |
 | - | - | 
 
-## Issues em Débito
+#### Issues em Débito
 
 | Issue | Status |
 | :---: | :---: |
