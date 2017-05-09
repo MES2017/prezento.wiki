@@ -6,17 +6,17 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 * Handle unsupported format requests ([link](https://github.com/mezuro/prezento/issues/301))
 * Remove home link ([link](https://github.com/mezuro/prezento/issues/366))
 
-## Issues em revisão
+## Issues em revisão (PR em aberto)
 
 * Remove 'back' buttons ([link](https://github.com/mezuro/prezento/issues/390))
 * Replace webrick by puma ([link](https://github.com/mezuro/prezento/issues/383))
 * Handle invalid dates for processing with date ([link](https://github.com/mezuro/prezento/issues/283))
+* Use flags for language selection ([link](https://github.com/mezuro/prezento/issues/397))
+* Tutorial page has overriding cards ([link](https://github.com/mezuro/mezuro.github.io/issues/6))
 
 ## Issues alocadas
 
-* Use flags for language selection ([link](https://github.com/mezuro/prezento/issues/397))
 * Display user avatar instead of name ([link](https://github.com/mezuro/prezento/issues/398))
-* Tutorial page has overriding cards ([link](https://github.com/mezuro/mezuro.github.io/issues/6))
 
 ## Issues no backlog
 
