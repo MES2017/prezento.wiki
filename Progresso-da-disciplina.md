@@ -25,3 +25,4 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 * Handle text format requests ([link](https://github.com/mezuro/prezento/issues/296))
 * ProjectAttributes image ([link](https://github.com/mezuro/prezento/issues/264))
 * Replace Konacha by Teaspoon ([link](https://github.com/mezuro/prezento/pull/395))
+* [Share button does not appear on top of cards with white images](https://github.com/mezuro/mezuro.github.io/issues/8)
