@@ -23,6 +23,10 @@ Como as issues serão individuais, não haverá pareamento nesta sprint.
 | [Blue screen randomly appears when any key is typed into header search form](https://github.com/mezuro/mezuro.github.io/issues/9) | Pedro Ivo |
 | [Handle text format requests](https://github.com/mezuro/prezento/issues/296) | Vítor Barbosa |
 
+### Issues adicionadas
+
+| [Add rubocop](https://github.com/mezuro/prezento/issues/293) | Marcelo Martins |
+
 ### Resultados
 
 #### Issues Concluídas
