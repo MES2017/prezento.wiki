@@ -42,3 +42,9 @@ Como as issues serão individuais, não haverá pareamento nesta sprint.
 | Issue | Status |
 | :---: | :---: |
 | - | - | 
+
+#### Issues canceladas
+
+| Issue | Membro |
+| :---: | :---: |
+| [ProjectAttributes image](https://github.com/mezuro/prezento/issues/264) | Marcelo Martins |
