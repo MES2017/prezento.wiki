@@ -25,6 +25,8 @@ Como as issues serão individuais, não haverá pareamento nesta sprint.
 
 ### Issues adicionadas
 
+| Issue | Membro |
+| :---: | :---: |
 | [Add rubocop](https://github.com/mezuro/prezento/issues/293) | Marcelo Martins |
 
 ### Resultados
