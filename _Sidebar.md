@@ -1,8 +1,8 @@
-# Acompanhamento
+## Acompanhamento
 
 * [Progresso da Disciplina](https://github.com/MES2017/prezento/wiki/Progresso-da-disciplina)
 
-# Planejamento e Execução das Sprints
+## Planejamento e Execução das Sprints
 
 * [Sprint 0](https://github.com/MES2017/prezento/wiki/Sprint-0)
 * [Sprint 1](https://github.com/MES2017/prezento/wiki/Sprint-1)
