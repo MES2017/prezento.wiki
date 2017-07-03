@@ -102,6 +102,10 @@ As issues listadas abaixo foram trabalhadas pelos membros da disciplina de Manut
   * Pull request 1: https://github.com/mezuro/prezento/issues/415
   * Pull request 2: https://github.com/mezuro/prezento/pull/416
 
+* __[PR ABERTO]__ Add Rubocop
+  * Issue: https://github.com/mezuro/prezento/issues/293
+  * Pull request: https://github.com/mezuro/prezento/pull/417
+
 ----------------------------------------------
 
 ### Sprint 4 (Clean Code) (30/05 a 08/06)
