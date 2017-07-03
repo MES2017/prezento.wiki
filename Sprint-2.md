@@ -2,7 +2,6 @@
 
 <p align="justify">A Sprint 2 tem como objetivo solucionar issues relacionadas à usabilidade do sistema. Optou-se por resolver tais issues porque na Sprint 1 ocorreram alguns empecilhos com o servidor do Mezuro, e a equipe externa aguarda a manutenção do servidor para continuar trabalhando com issues ligadas ao back-end</p>
 
-
 ------------------
 
 ### Duração da Sprint
@@ -17,7 +16,7 @@
 
 ### Sprint Backlog
 
-Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 1, definiu-se 3 issues para o blacklog da Sprint, sendo uma issue alocada por par:
+Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 1, definiu-se 4 issues para o backlog desta sprint:
 
 | Issue | Dupla |
 | :---: | :---: |
@@ -30,15 +29,13 @@ Seguindo a metodologia dos pareamentos e a experiência adquirida da Sprint 1, d
 
 #### Issues Concluídas
 
-| Issue | Dupla | Status |
-| :---: | :---: | :---: |
-| [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | Vítor Barbosa / Marcelo Martins | PR aceito ([pull request](https://github.com/mezuro/prezento/pull/408)) |
-| [Use Flags for Language Selection](https://github.com/mezuro/prezento/issues/397) | Marcelo Martins / Vítor Barbosa | PR aberto ([pull request](https://github.com/mezuro/prezento/pull/409)) |
-| [Display User Avatar instead of Name](https://github.com/mezuro/prezento/issues/398) | Pedro Ivo / Lucas Amoedo | PR aberto ([pull request](https://github.com/mezuro/prezento/pull/411)) |
-| [Tutorial page has overriding cards](https://github.com/mezuro/mezuro.github.io/issues/6) | Kassia Catarine / Marcelo Cristiano | PR aberto ([pull request](https://github.com/mezuro/mezuro.github.io/pull/7)) |
+| Issue | Status |
+| :---: | :---: |
+| [Remove Home Link](https://github.com/mezuro/prezento/issues/366) | [Pull request aceito](https://github.com/mezuro/prezento/pull/408) |
+| [Use Flags for Language Selection](https://github.com/mezuro/prezento/issues/397) | [Pull request aberto](https://github.com/mezuro/prezento/pull/409) |
+| [Display User Avatar instead of Name](https://github.com/mezuro/prezento/issues/398) | [Pull request aberto](https://github.com/mezuro/prezento/pull/411) |
+| [Tutorial page has overriding cards](https://github.com/mezuro/mezuro.github.io/issues/6) | [Pull request aberto](https://github.com/mezuro/mezuro.github.io/pull/7) |
 
 #### Issues em Débito
 
-| Issue | Dupla | Status |
-| :---: | :---: | :---: |
-| - | -| -| 
+Nenhuma issue em débito nesta sprint.
