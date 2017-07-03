@@ -2,9 +2,9 @@ As issues listadas abaixo serão trabalhadas pelos membros da disciplina de Manu
 
 ## Issues concluídas (PR aceito)
 
-* Fix page to show the header ([link](https://github.com/mezuro/mezuro.github.io/issues/3), [pull request](https://github.com/mezuro/mezuro.github.io/pull/4))
-* Handle unsupported format requests ([link](https://github.com/mezuro/prezento/issues/301), [pull request](https://github.com/mezuro/prezento/pull/400))
-* Remove home link ([link](https://github.com/mezuro/prezento/issues/366), [pull request](https://github.com/mezuro/prezento/pull/408))
+* Fix page to show the header ([issue](https://github.com/mezuro/mezuro.github.io/issues/3), [pull request](https://github.com/mezuro/mezuro.github.io/pull/4))
+* Handle unsupported format requests ([issue](https://github.com/mezuro/prezento/issues/301), [pull request](https://github.com/mezuro/prezento/pull/400))
+* Remove home link ([issue](https://github.com/mezuro/prezento/issues/366), [pull request](https://github.com/mezuro/prezento/pull/408))
 
 ## Issues em revisão (PR em aberto)
 
