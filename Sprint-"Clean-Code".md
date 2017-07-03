@@ -27,18 +27,20 @@ Como as issues serão individuais, não haverá pareamento nesta sprint.
 | [2 issues de complexidade], [2 arquivos com duplicação] e [3 arquivos com más práticas] | Pedro Ivo |
 | [2 issues de complexidade], [2 arquivos com duplicação] e [3 arquivos com más práticas] | Vítor Barbosa |
 
-Para melhor acompanhamento destas tarefas utilizou-se de uma planilha no Drive, onde foram detalhadas tais issues e arquivos que são passíveis de manutenção. Disponível em: [Planilha](https://docs.google.com/spreadsheets/d/14g1Ojw5CR4IFd1rp-_kC8yZXQbKjwXfSrFjBpm85K0Q/edit?usp=sharing)
+Para melhor acompanhamento destas tarefas utilizou-se de uma planilha no Google Drive, onde foram detalhadas tais issues e arquivos que são passíveis de manutenção. Disponível neste [link](https://docs.google.com/spreadsheets/d/14g1Ojw5CR4IFd1rp-_kC8yZXQbKjwXfSrFjBpm85K0Q/edit?usp=sharing).
 
 ### Resultados
+
+Ao fim desta sprint, todas as contribuições de cada integrante da equipe foram agrupadas em uma única _branch_ e, a partir desta, foi gerado um _pull request_ para o repositório oficial correspondente.
 
 #### Issues Concluídas
 
 | Issue | Status |
 | :---: | :---: |
-| - | - | 
+| [__Prezento__] Fix CodeClimate and MetricFu issues | [Pull request aberto](https://github.com/mezuro/prezento/pull/418) | 
+| [__KalibroConfigurations__] Fix CodeClimate and MetricFu issues | [Pull request aberto](https://github.com/mezuro/kalibro_configurations/pull/100) | 
+| [__KalibroProcessor__] Fix CodeClimate and MetricFu issues | [Pull request aberto](https://github.com/mezuro/kalibro_processor/pull/238) | 
 
 #### Issues em Débito
 
-| Issue | Status |
-| :---: | :---: |
-| - | - | 
+Não houveram issue em débito nesta sprint.
