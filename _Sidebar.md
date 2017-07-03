@@ -9,3 +9,4 @@
 * [Sprint 2](https://github.com/MES2017/prezento/wiki/Sprint-2)
 * [Sprint 3](https://github.com/MES2017/prezento/wiki/Sprint-3)
 * [Sprint Clean Code](https://github.com/MES2017/prezento/wiki/Sprint-%22Clean-Code%22)
+* [Sprint 5 (SOLID)](https://github.com/MES2017/prezento/wiki/Sprint-5-(SOLID))
