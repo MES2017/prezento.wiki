@@ -26,9 +26,8 @@
 | :---: | :---: |
 | Apply polymorphism to MetricSnapshot | [Pull request aberto](https://github.com/mezuro/kalibro_configurations/pull/101) | 
 | Extract 'infinity extractor' from KalibroRange | [Pull request aberto](https://github.com/mezuro/kalibro_configurations/pull/102) | 
+| Remove multifunctionality of save_and_redir method | [Pull request aberto](https://github.com/mezuro/prezento/pull/419) | 
 
 #### Issues em Débito
 
-| Issue | Status |
-| :---: | :---: |
-| Remove multifunctionality of save_and_redir method | Não concluída | 
+Não houveram issues em débito nesta sprint.
